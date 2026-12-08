@@ -1,0 +1,27 @@
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Tournament data & sensitive exports (prevents leaking player PII)
+*.xlsx
+*.xls
+*.csv
+*.pdf
+
+# Streamlit local secrets / config overrides
+.streamlit/secrets.toml
+
+# Environment variables
+.env
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
